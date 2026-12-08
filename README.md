@@ -1,1 +1,1 @@
-THIS IS A README, SO READ ME
+We have cool stuff that you should check out
