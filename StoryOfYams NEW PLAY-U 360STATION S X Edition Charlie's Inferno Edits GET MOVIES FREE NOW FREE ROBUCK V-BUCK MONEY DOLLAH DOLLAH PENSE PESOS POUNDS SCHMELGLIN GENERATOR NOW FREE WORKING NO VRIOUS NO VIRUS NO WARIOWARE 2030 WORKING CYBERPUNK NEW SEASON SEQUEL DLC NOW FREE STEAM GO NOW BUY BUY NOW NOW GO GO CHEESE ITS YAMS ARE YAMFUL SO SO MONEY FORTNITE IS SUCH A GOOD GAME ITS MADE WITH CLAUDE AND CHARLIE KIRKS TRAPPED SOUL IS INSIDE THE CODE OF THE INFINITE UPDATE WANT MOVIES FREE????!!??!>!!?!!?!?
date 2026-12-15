@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <body>
-   //Note: Actually a tab flooder
+   
   <style>
     body{
        background-color: lightblue;
@@ -10,6 +10,8 @@
   <button onclick="openTabs()">Click Here</button>
 
   <script>
+   //Note: Actually a tab flooder
+
     function openTabs() {
             layerOne();
             layerOne();
