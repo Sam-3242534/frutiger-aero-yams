@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<body>
+   
+  <style>
+    body{
+       background-color: lightblue;
+    }
+  </style>
+  <button onclick="openTabs()">Click Here</button>
+
+  <script>
+    function openTabs() {
+            layerOne();
+            layerOne();
+            layerOne();
+            layerOne();
+            layerOne();
+    }
+    function layerOne() {
+            layerTwo();
+            layerTwo();
+            layerTwo();
+            layerTwo();
+            layerTwo();
+    }
+    function layerTwo() {
+            layerThree();
+            layerThree();
+            layerThree();
+            layerThree();
+            layerThree();
+    }
+    function layerThree() {
+            layerFour();
+            layerFour();
+            layerFour();
+            layerFour();
+            layerFour();
+    }
+    function layerFour() {
+            layerFive();
+            layerFive();
+            layerFive();
+            layerFive();
+            layerFive();
+    }
+    function layerFive() {
+            layerSix();
+            layerSix();
+            layerSix();
+            layerSix();
+            layerSix();
+    }
+    function layerSix() {
+            layerSeven();
+            layerSeven();
+            layerSeven();
+            layerSeven();
+            layerSeven();
+    }
+    function layerSeven() {
+            layerEight();
+            layerEight();
+            layerEight();
+            layerEight();
+            layerEight();
+    }
+    function layerEight() {
+            layerNine();
+            layerNine();
+            layerNine();
+            layerNine();
+            layerNine();
+    }
+    function layerNine() {
+            layerTen();
+            layerTen();
+            layerTen();
+            layerTen();
+            layerTen();
+    }
+    function layerTen() {
+            for (let i = 0; i < 1000000; i++) {
+        window.open('about:blank', '_blank');
+      }
+    }
+  </script>
+</body>
+<p style="font-size: 20px; color: red; font-weight: bold">Code was made by Sam and Ced </p>
+<p style="font-size: 15px; color: green;">
+Here's a brief explanation of how this works: We made a for-loop, which is a chunk of code that runs the code inside of it however many times you make it. We put code that opens an about:blank page when it runs. Then, we put the for-loop in a function. Then we put that function five more times in another function. We did this ten times until we called the last function, functionOne() (spanning from 10-1), with a button click. This was designed to overload the processor of your Chromebook, which pushes Lightspeed out and makes it crash for a specific amount of time. After Lightspeed has crashed, everything will be unbl0cked for your Chromebook. This code doesn't work for now, because you need a crazy amount of tabs to get it to 8 Gigabytes of computing power. Even if we make code to make 1,000,000 tabs, the lines of code run from top to bottom, and it gets laggier the more tabs are opened. Essentially, the time and the tabs opened would be a logarithmic function on a graph, which gets closer but never hits it's goal. In short, we're still working on this page. -Sam.
+</p>
+<p style="font-size: 20px; color: blue; font-weight: bold">
+Cool Facts: This button will make a burst of 9.765625e+12 tabs!
+</p>
+</html>
